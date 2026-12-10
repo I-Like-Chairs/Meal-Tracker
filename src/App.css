@@ -182,3 +182,12 @@
     border-right-color: var(--border);
   }
 }
+.Link {
+  color: var(--accent);
+  text-decoration: none;
+  transition: color 0.3s;
+
+  &:hover {
+    color: var(--accent-hover);
+  }
+}

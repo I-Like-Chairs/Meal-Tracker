@@ -1,0 +1,25 @@
+.recipes-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0 24px 32px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.recipe-card {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.recipe-card img {
+  width: 100%;
+  display: block;
+}
+
+.recipe-card h2 {
+  font-size: 18px;
+  margin: 0;
+  padding: 12px;
+}
