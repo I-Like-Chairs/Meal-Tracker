@@ -1,11 +1,26 @@
-import { Link } from 'react-router-dom';
+import { Link } from "react-router-dom";
 function NavigationBar() {
   return (
-    <nav style={{ display: 'flex', gap: '1rem', padding: '1rem', backgroundColor: '#382e2e' }}>
-        <Link to="/" className="Link">Home</Link>
-        <Link to="/about" className="Link">About</Link>
-        <Link to="/contact" className="Link">Contact</Link>
-        <Link to="/recipes" className="Link">Recipes</Link>
+    <nav
+      style={{
+        display: "flex",
+        gap: "1rem",
+        padding: "1rem",
+        backgroundColor: "#382e2e",
+      }}
+    >
+      <Link to="/" className="Link">
+        Home
+      </Link>
+      <Link to="/about" className="Link">
+        About
+      </Link>
+      <Link to="/contact" className="Link">
+        Contact
+      </Link>
+      <Link to="/recipes" className="Link">
+        Recipes
+      </Link>
     </nav>
   );
 }

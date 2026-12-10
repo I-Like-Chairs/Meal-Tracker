@@ -167,7 +167,7 @@
 
   &::before,
   &::after {
-    content: '';
+    content: "";
     position: absolute;
     top: -4.5px;
     border: 5px solid transparent;
@@ -190,4 +190,12 @@
   &:hover {
     color: var(--accent-hover);
   }
+}
+main {
+  flex-grow: 1;
+  width: 1126px;
+  max-width: 100%;
+  margin: 0 auto;
+  box-sizing: border-box;
+  border-inline: 1px solid var(--border);
 }
