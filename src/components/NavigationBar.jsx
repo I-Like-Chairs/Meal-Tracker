@@ -1,12 +1,16 @@
 import { Link } from "react-router-dom";
+import { useContext } from "react";
+import { ThemeContext } from "../context/ThemeContext.jsx";
+import ThemeToggle from "./ThemeToggle.jsx";
 function NavigationBar() {
+  const { theme, toggleTheme } = useContext(ThemeContext);
   return (
     <nav
       style={{
         display: "flex",
         gap: "1rem",
         padding: "1rem",
-        backgroundColor: "#382e2e",
+        backgroundColor: theme === "dark" ? "#382e2e" : "#b4a292",
         justifyContent: "space-between",
         color: "white",
         textDecoration: "none",
@@ -27,7 +31,7 @@ function NavigationBar() {
           display: "flex",
           gap: "1rem",
           padding: "1rem",
-          backgroundColor: "#382e2e",
+          backgroundColor: theme === "dark" ? "#382e2e" : "#b4a292",
           justifyContent: "space-around",
           color: "white",
           textDecoration: "none",
@@ -39,9 +43,13 @@ function NavigationBar() {
         <Link to="/" className="Link">
           Home
         </Link>
-        <Link to="/about" className="Link">
+
+        {
+          // none of these are used, maybe in the future, but for now, they are commented out
+          /* <Link to="/about" className="Link">
           About
-        </Link>
+        </Link> */
+        }
         {/* <Link to="/contact" className="Link">
         Contact
       </Link> */}
@@ -54,6 +62,7 @@ function NavigationBar() {
         <Link to="/calendar" className="Link">
           Calendar
         </Link>
+        <ThemeToggle />
       </div>
     </nav>
   );
