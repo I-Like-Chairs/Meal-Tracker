@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
 import IngredientItem from "../components/IngredientItem.jsx";
+import AddToCalendar from "../components/AddToCalendar.jsx";
 import "./RecipesDetails.css";
 
 function RecipeDetails() {
@@ -68,7 +69,7 @@ function RecipeDetails() {
       <p>
         {meal.strCategory} | {meal.strArea}
       </p>
-
+      <AddToCalendar meal={meal} />
       <h2>Ingredients</h2>
       <p>Click an ingredient to add it to your shopping list.</p>
       <div className="ingredients">

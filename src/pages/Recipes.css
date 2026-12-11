@@ -52,7 +52,8 @@
   background: var(--bg);
   color: var(--text-h);
 }
-.card-calendar {
+
+.add-to-calendar {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
@@ -60,8 +61,8 @@
   padding: 0 12px 12px;
 }
 
-.card-calendar input,
-.card-calendar button {
+.add-to-calendar input,
+.add-to-calendar button {
   font: inherit;
   font-size: 14px;
   padding: 6px 8px;
@@ -71,6 +72,6 @@
   color: var(--text-h);
 }
 
-.card-calendar button {
+.add-to-calendar button {
   cursor: pointer;
 }

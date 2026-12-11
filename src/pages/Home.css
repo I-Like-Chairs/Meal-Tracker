@@ -1,0 +1,100 @@
+.home-tiles {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  padding: 24px;
+}
+
+.home-tile {
+  flex: 1 1 200px;
+  max-width: 260px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  text-decoration: none;
+  color: inherit;
+  transition: box-shadow 0.2s;
+}
+
+.home-tile:hover {
+  box-shadow: var(--shadow);
+}
+
+.random-meal {
+  max-width: 300px;
+  margin: 0 auto;
+  padding-bottom: 32px;
+}
+
+.random-meal img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.random-meal a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.random-button {
+  font: inherit;
+  padding: 8px 16px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--text-h);
+  cursor: pointer;
+}
+.bmi {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 0 24px 32px;
+}
+
+.bmi form {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.bmi input,
+.bmi button {
+  font: inherit;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--text-h);
+}
+
+.bmi input {
+  width: 130px;
+}
+
+.bmi button {
+  cursor: pointer;
+}
+
+.bmi-error {
+  color: #d33;
+  margin-top: 12px;
+}
+
+.bmi-result {
+  margin-top: 12px;
+}
+.home-columns {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+  padding: 0 24px 32px;
+}
+
+.home-column {
+  flex: 1 1 300px;
+  max-width: 400px;
+}
