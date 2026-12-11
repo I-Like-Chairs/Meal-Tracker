@@ -32,6 +32,20 @@ function Recipes() {
     meal.strMeal.toLowerCase().includes(search.toLowerCase()),
   );
 
+  function addToCalendar(meal, date) {
+    const saved = JSON.parse(localStorage.getItem("calendar") || "[]");
+
+    saved.push({
+      id: Date.now(),
+      date: date,
+      name: meal.strMeal,
+      image: meal.strMealThumb,
+      mealId: meal.idMeal,
+    });
+
+    localStorage.setItem("calendar", JSON.stringify(saved));
+  }
+
   return (
     <div>
       <h1>Recipes</h1>

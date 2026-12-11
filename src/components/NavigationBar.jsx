@@ -24,6 +24,9 @@ function NavigationBar() {
       <Link to="/shopping-list" className="Link">
         Shopping List
       </Link>
+      <Link to="/calendar" className="Link">
+        Calendar
+      </Link>
     </nav>
   );
 }

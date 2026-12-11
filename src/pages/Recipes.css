@@ -52,3 +52,25 @@
   background: var(--bg);
   color: var(--text-h);
 }
+.card-calendar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 12px 12px;
+}
+
+.card-calendar input,
+.card-calendar button {
+  font: inherit;
+  font-size: 14px;
+  padding: 6px 8px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--text-h);
+}
+
+.card-calendar button {
+  cursor: pointer;
+}

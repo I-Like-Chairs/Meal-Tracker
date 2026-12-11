@@ -7,6 +7,7 @@ import Contact from "./pages/Contact.jsx";
 import Recipes from "./pages/Recipes.jsx";
 import RecipeDetails from "./pages/RecipesDetails.jsx";
 import ShoppingList from "./pages/ShoppingList.jsx";
+import Calendar from "./pages/Calendar.jsx";
 
 const router = createBrowserRouter([
   {
@@ -19,6 +20,7 @@ const router = createBrowserRouter([
       { path: "recipes", element: <Recipes /> },
       { path: "recipes/:id", element: <RecipeDetails /> },
       { path: "shopping-list", element: <ShoppingList /> },
+      { path: "calendar", element: <Calendar /> },
     ],
   },
 ]);
