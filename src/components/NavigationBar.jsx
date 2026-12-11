@@ -16,6 +16,7 @@ function NavigationBar() {
         textDecoration: "none",
         fontWeight: "bold",
         fontSize: "1.2rem",
+        flexWrap: "wrap",
       }}
     >
       <div
@@ -24,15 +25,24 @@ function NavigationBar() {
           alignItems: "center",
         }}
       >
-        <h1>🌮 Meal Tracker 🌮</h1>
+        <h1
+          style={{
+            fontSize: "clamp(1.4rem, 5vw, 2.2rem)",
+            margin: 0,
+            fontFamily: "Ga Maamli",
+          }}
+        >
+          🌮 Meal Tracker 🌮
+        </h1>
       </div>
       <div
         style={{
           display: "flex",
+          flexWrap: "wrap",
           gap: "1rem",
           padding: "1rem",
           backgroundColor: theme === "dark" ? "#382e2e" : "#b4a292",
-          justifyContent: "space-around",
+          justifyContent: "center",
           color: "white",
           textDecoration: "none",
           fontWeight: "bold",

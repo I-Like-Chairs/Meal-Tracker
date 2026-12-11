@@ -23,7 +23,13 @@ function Home() {
 
   return (
     <div className="home">
-      <h1>Welcome to the Meal Tracker App!</h1>
+      <h1>
+        Welcome to the{" "}
+        <span style={{ fontFamily: "Ga Maamli", margin: "0 0.3em" }}>
+          Meal Tracker
+        </span>{" "}
+        App!
+      </h1>
       <p>Plan your meals, shop smarter and eat healthier, all in one place.</p>
 
       <div className="home-tiles">

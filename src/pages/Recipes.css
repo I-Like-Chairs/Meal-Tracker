@@ -34,6 +34,7 @@
   border-radius: 6px;
   background: var(--bg);
   color: var(--text-h);
+  margin-bottom: 24px;
 }
 .filters {
   display: flex;

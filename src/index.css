@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Ga+Maamli&display=swap");
+
 :root {
   --text: #6b6375;
   --text-h: #08060d;
@@ -145,4 +147,7 @@ code {
   background: var(--bg);
   color: var(--text-h);
   cursor: pointer;
+}
+main > div > p {
+  padding: 0 16px;
 }

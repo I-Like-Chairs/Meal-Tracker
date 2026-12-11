@@ -22,7 +22,9 @@
 
 .item-text {
   flex: 1;
+  min-width: 0;
   text-align: left;
+  word-break: break-word;
 }
 
 .item-text.done {

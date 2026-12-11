@@ -123,3 +123,33 @@
   color: var(--text-h);
   text-decoration: none;
 }
+@media (max-width: 600px) {
+  .calendar-grid {
+    gap: 2px;
+    padding: 0 4px 24px;
+  }
+
+  .weekday {
+    font-size: 12px;
+  }
+
+  .day {
+    min-height: 64px;
+    padding: 2px;
+    font-size: 11px;
+  }
+
+  .calendar-meal {
+    font-size: 10px;
+  }
+
+  /* zdjęcia w tak wąskich komórkach i tak są nieczytelne */
+  .calendar-meal img {
+    display: none;
+  }
+
+  .calendar-header h2 {
+    min-width: 0;
+    font-size: 18px;
+  }
+}
