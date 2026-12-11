@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import "./Recipes.css";
-import { Link } from "react-router-dom";
+import RecipesFilters from "../components/RecipesFilters.jsx";
+import RecipesCard from "../components/RecipesCard.jsx";
 
 function Recipes() {
   const [meals, setMeals] = useState([]);
@@ -35,38 +36,19 @@ function Recipes() {
     <div>
       <h1>Recipes</h1>
 
-      <div className="filters">
-        <input
-          className="search-bar"
-          type="text"
-          placeholder="Search recipes..."
-          value={search}
-          onChange={(e) => setSearch(e.target.value)}
-        />
-
-        <select
-          className="category-select"
-          value={category}
-          onChange={(e) => setCategory(e.target.value)}
-        >
-          {categories.map((cat) => (
-            <option key={cat.idCategory} value={cat.strCategory}>
-              {cat.strCategory}
-            </option>
-          ))}
-        </select>
-      </div>
+      <RecipesFilters
+        search={search}
+        onSearchChange={setSearch}
+        category={category}
+        onCategoryChange={setCategory}
+        categories={categories}
+      />
 
       {filteredMeals.length === 0 && <p>No recipes found.</p>}
 
       <ul className="recipes-grid">
         {filteredMeals.map((meal) => (
-          <li key={meal.idMeal} className="recipe-card">
-            <Link to={`/recipes/${meal.idMeal}`}>
-              <img src={meal.strMealThumb} alt={meal.strMeal} />
-              <h2>{meal.strMeal}</h2>
-            </Link>
-          </li>
+          <RecipesCard key={meal.idMeal} meal={meal} />
         ))}
       </ul>
     </div>

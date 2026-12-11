@@ -49,3 +49,7 @@ h1 {
   justify-content: center;
   line-height: 1.2;
 }
+.ingredient.added {
+  border-color: var(--accent);
+  background: var(--accent-bg);
+}
