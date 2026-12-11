@@ -2,7 +2,7 @@
 
 Aplikacja webowa w Reakcie do planowania posiłków. Pozwala przeglądać przepisy z publicznego API TheMealDB, tworzyć listę zakupów z ich składników i rozpisywać dania w kalendarzu.
 
-🔗 **Działająca wersja:** [WSTAW LINK](https://github.com/I-Like-Chairs/Meal-Tracker/edit/master/README.md)
+🔗 **Działająca wersja:** [Link!](https://github.com/I-Like-Chairs/Meal-Tracker/edit/master/README.md)
 
 ![Strona główna](docs/screenshots/home.png)
 
